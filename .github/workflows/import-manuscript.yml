@@ -1,0 +1,27 @@
+name: import-manuscript
+
+on:
+  push:
+    paths:
+      - '.github/workflows/import-manuscript.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download the manuscript bundle
+        run: curl -fsSL -o /tmp/manuscript.zip "https://tmpfiles.org/dl/wrAM3O5LTk9s/manuscript-import.zip"
+      - name: Unpack into the repository
+        run: unzip -o /tmp/manuscript.zip -d .
+      - name: Commit the manuscript
+        run: |
+          git config user.name "dragonmahan-sketch"
+          git config user.email "dragonmahan@gmail.com"
+          git add -A
+          git commit -m "Add the manuscript: twenty-one chapters, epilogue, and the book files"
+          git push
