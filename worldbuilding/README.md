@@ -20,14 +20,16 @@ Two rules keep the project from quietly rewriting the novel:
 | # | Volume | What it holds | Status |
 | --- | --- | --- | --- |
 | 01 | [`01-canon.md`](01-canon.md) | Everything the novel already asserts: places, timeline, systems, cast, numbers that must not drift, and the questions it leaves open | **done, corrected twice** |
-| 02 | `02-city.md` | Geography, districts, riverside, transport, money, law, newspapers | not started |
+| 02 | [`02-city.md`](02-city.md) | The map: the river, the eight quarters, routes and times, money, law, newspapers, hooks by quarter | **done — with [`map-pallsbury.svg`](map-pallsbury.svg)** |
 | 03 | [`03-luck.md`](03-luck.md) | The rules: what luck is, the twelve laws, the six operations, the jars, the penny, and a compact mechanic for play | **done** |
 | 04 | `04-people.md` | Dossiers: the League, the Collateral, the hospital, the Guild, the families, the dead | not started |
 | 05 | `05-history.md` | The full timeline, the 1950 takeover, the November 1994 vote, the January 1995 failure | not started |
 | 06 | [`06-changes.md`](06-changes.md) | Proposed manuscript changes, logged before they are made | C-001 resolved and applied |
 | 07 | `07-play.md` | The game layer: factions, pressure, scenario hooks, how to run a night in Pallsbury | not started |
 
-**Next up:** `02-city.md`, because every hook in `03-luck.md` needs an address. Then `04-people.md`, then `05-history.md`, and `07-play.md` last, once there is something solid to play with.
+**The map** is `map-pallsbury.svg` — a schematic, not a survey. It shows the river, the only bridge, the eight quarters and sixteen numbered places from the book, and it is meant to be printed, marked up, and argued with.
+
+**Next up:** `04-people.md`, so every address on that map has somebody in it. Then `05-history.md`, and `07-play.md` last, once there is something solid to play with.
 
 ## The spine, in one paragraph
 
@@ -35,7 +37,7 @@ The city's luck was never owned, only lent, and the Pallsbury Benevolent Society
 
 ## What the setting has to be good at
 
-- **A city that can be walked** — districts, routes, and what is on the other side of the bridge.
-- **A luck economy that can be spent** — what it buys, what it costs, who notices. This is `03-luck.md`; the short answer is that it buys one perfect day and the price is paid by a street.
+- **A city that can be walked** — districts, routes, and what is on the other side of the bridge. That is `02-city.md`.
+- **A luck economy that can be spent** — what it buys, what it costs, who notices. That is `03-luck.md`; the short answer is that it buys one perfect day and the price is paid by a street.
 - **Factions with reasons** — the Guild, the bank, the Collateral, the hospital, the League: each one wants something it can name.
 - **Hooks that do not need the heroes** — a night in Pallsbury should be playable without Artie and Sawyer in the room.
