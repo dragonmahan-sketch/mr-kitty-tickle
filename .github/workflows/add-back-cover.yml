@@ -1,0 +1,34 @@
+name: add-back-cover
+
+on:
+  push:
+    paths:
+      - '.github/workflows/add-back-cover.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch the back cover
+        run: |
+          curl -fsSL -o /tmp/update.zip "https://x0.at/W5n1.zip"
+          sha256sum /tmp/update.zip
+          unzip -o /tmp/update.zip -d .
+
+      - name: Commit
+        run: |
+          set -e
+          git config user.name "dragonmahan-sketch"
+          git config user.email "dragonmahan@gmail.com"
+          git add -A
+          git commit -m "Add the back cover"
+          git push
+
+      - name: Report
+        run: ls -l cover
