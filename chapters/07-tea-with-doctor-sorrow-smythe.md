@@ -60,7 +60,7 @@ It was a Victoria sponge. It was, without question, the finest Victoria sponge A
 
 "I make them constantly. It's a compulsion." He poured the tea with the same beautiful, careful economy Artie had seen in the opera house, and set the cup down without a sound. "It used to be a hobby. Then I found that if I stop, I start thinking about the inquiry, and if I start thinking about the inquiry I don't sleep for a week, and if I don't sleep for a week I begin to *drain*, and people notice, and then—" He gestured at the room, at the piano, at the clean glass. "Then I am alone again, which is the only thing I have ever been good at."
 
-"The inquiry," said Artie. "1994. The outbreak at St. Alder's."
+"The inquiry," said Artie. "1995. The outbreak at St. Alder's."
 
 "Yes."
 
@@ -98,7 +98,7 @@ Doctor Sorrow-Smythe looked at him for a long time.
 
 "Yes."
 
-"I should warn you that it won't work. I haven't laughed since 1994. It isn't a matter of will. It's a—" He turned his hand over, palm up, as though showing Artie something small and broken. "The mechanism is gone."
+"I should warn you that it won't work. I haven't laughed since 1995. It isn't a matter of will. It's a—" He turned his hand over, palm up, as though showing Artie something small and broken. "The mechanism is gone."
 
 "Can I try?"
 

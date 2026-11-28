@@ -12,7 +12,7 @@ It was not a manifesto. That was the thing that broke his heart. A manifesto wou
 
 *I will therefore be brief.*
 
-*The emergency fund was established in 1988 to pay for the replacement of the boiler at St. Alder's Children's Hospital, which failed in the winter of 1994, and which the hospital had warned would fail. In the winter of 1994 my daughter Amelia, who was nine years old and who had a heart condition, was a patient in Ward Three of that hospital.*
+*The emergency fund was established in 1988 to pay for the replacement of the boiler at St. Alder's Children's Hospital, which failed on the 14th of January 1995, and which the hospital had warned would fail. In January 1995 my daughter Amelia, who was nine years old and who had a heart condition, was a patient in Ward Three of that hospital.*
 
 *The boiler failed on the 14th of January. The ward was without heat for nineteen hours. Amelia contracted pneumonia on the 17th and died on the 23rd.*
 
@@ -58,7 +58,7 @@ The dragon, who had been asleep on the second chair with his tail hanging off it
 
 "What does it say?"
 
-"It says it was replaced in 1996." Artie looked up. "It *was* replaced. In 1996. Two years after she died. They found the money. They found it the moment there was a story in the paper about a dead child, and it was too late, and nobody ever told him."
+"It says it was replaced in 1996." Artie looked up. "It *was* replaced. In 1996. A year after she died. They found the money. They found it the moment there was a story in the paper about a dead child, and it was too late, and nobody ever told him."
 
 Sawyer put his head down on his forefeet.
 

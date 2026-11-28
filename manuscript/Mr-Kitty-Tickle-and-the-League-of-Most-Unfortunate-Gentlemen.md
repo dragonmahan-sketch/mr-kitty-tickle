@@ -1789,7 +1789,7 @@ It was a Victoria sponge. It was, without question, the finest Victoria sponge A
 
 "I make them constantly. It's a compulsion." He poured the tea with the same beautiful, careful economy Artie had seen in the opera house, and set the cup down without a sound. "It used to be a hobby. Then I found that if I stop, I start thinking about the inquiry, and if I start thinking about the inquiry I don't sleep for a week, and if I don't sleep for a week I begin to *drain*, and people notice, and then—" He gestured at the room, at the piano, at the clean glass. "Then I am alone again, which is the only thing I have ever been good at."
 
-"The inquiry," said Artie. "1994. The outbreak at St. Alder's."
+"The inquiry," said Artie. "1995. The outbreak at St. Alder's."
 
 "Yes."
 
@@ -1827,7 +1827,7 @@ Doctor Sorrow-Smythe looked at him for a long time.
 
 "Yes."
 
-"I should warn you that it won't work. I haven't laughed since 1994. It isn't a matter of will. It's a—" He turned his hand over, palm up, as though showing Artie something small and broken. "The mechanism is gone."
+"I should warn you that it won't work. I haven't laughed since 1995. It isn't a matter of will. It's a—" He turned his hand over, palm up, as though showing Artie something small and broken. "The mechanism is gone."
 
 "Can I try?"
 
@@ -2716,7 +2716,7 @@ It was not a manifesto. That was the thing that broke his heart. A manifesto wou
 
 *I will therefore be brief.*
 
-*The emergency fund was established in 1988 to pay for the replacement of the boiler at St. Alder's Children's Hospital, which failed in the winter of 1994, and which the hospital had warned would fail. In the winter of 1994 my daughter Amelia, who was nine years old and who had a heart condition, was a patient in Ward Three of that hospital.*
+*The emergency fund was established in 1988 to pay for the replacement of the boiler at St. Alder's Children's Hospital, which failed on the 14th of January 1995, and which the hospital had warned would fail. In January 1995 my daughter Amelia, who was nine years old and who had a heart condition, was a patient in Ward Three of that hospital.*
 
 *The boiler failed on the 14th of January. The ward was without heat for nineteen hours. Amelia contracted pneumonia on the 17th and died on the 23rd.*
 
@@ -2762,7 +2762,7 @@ The dragon, who had been asleep on the second chair with his tail hanging off it
 
 "What does it say?"
 
-"It says it was replaced in 1996." Artie looked up. "It *was* replaced. In 1996. Two years after she died. They found the money. They found it the moment there was a story in the paper about a dead child, and it was too late, and nobody ever told him."
+"It says it was replaced in 1996." Artie looked up. "It *was* replaced. In 1996. A year after she died. They found the money. They found it the moment there was a story in the paper about a dead child, and it was too late, and nobody ever told him."
 
 Sawyer put his head down on his forefeet.
 
@@ -4483,13 +4483,13 @@ On the ninth, Artie Pell stopped.
 
 "Doctor," he said. "Now."
 
-And Doctor Percival Sorrow-Smythe—who had spent thirty-two years draining the joy out of every room he walked into, who had made a cake every month to say sorry—came forward and knelt down on the other side, and put both his careful hands on either side of Lord Ambrose Wince's head.
+And Doctor Percival Sorrow-Smythe—who had spent thirty-one years draining the joy out of every room he walked into, who had made a cake every month to say sorry—came forward and knelt down on the other side, and put both his careful hands on either side of Lord Ambrose Wince's head.
 
 "I'm sorry," he said. "This is going to hurt."
 
 And he gave it back.
 
-It came out of him all at once—everything he had ever taken, thirty-two years of it, the whole hoard, the way a man gives back a suitcase he has been carrying since 1994—and it went into Ambrose Wince like water into a drought, and the most unfortunate gentleman in Pallsbury opened his mouth and *laughed*.
+It came out of him all at once—everything he had ever taken, thirty-one years of it, the whole hoard, the way a man gives back a suitcase he has been carrying since 1995—and it went into Ambrose Wince like water into a drought, and the most unfortunate gentleman in Pallsbury opened his mouth and *laughed*.
 
 It went up through the Reservoir of Sorrow and hit the twelfth jar and the jar *filled*—filled all at once, with a light that was not lamplight, with something warmer and heavier and older than luck—and the boiler, which had been built by a man who had read about boilers, discovered that it had swallowed a gift.
 

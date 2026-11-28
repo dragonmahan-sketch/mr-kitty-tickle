@@ -240,13 +240,13 @@ On the ninth, Artie Pell stopped.
 
 "Doctor," he said. "Now."
 
-And Doctor Percival Sorrow-Smythe—who had spent thirty-two years draining the joy out of every room he walked into, who had made a cake every month to say sorry—came forward and knelt down on the other side, and put both his careful hands on either side of Lord Ambrose Wince's head.
+And Doctor Percival Sorrow-Smythe—who had spent thirty-one years draining the joy out of every room he walked into, who had made a cake every month to say sorry—came forward and knelt down on the other side, and put both his careful hands on either side of Lord Ambrose Wince's head.
 
 "I'm sorry," he said. "This is going to hurt."
 
 And he gave it back.
 
-It came out of him all at once—everything he had ever taken, thirty-two years of it, the whole hoard, the way a man gives back a suitcase he has been carrying since 1994—and it went into Ambrose Wince like water into a drought, and the most unfortunate gentleman in Pallsbury opened his mouth and *laughed*.
+It came out of him all at once—everything he had ever taken, thirty-one years of it, the whole hoard, the way a man gives back a suitcase he has been carrying since 1995—and it went into Ambrose Wince like water into a drought, and the most unfortunate gentleman in Pallsbury opened his mouth and *laughed*.
 
 It went up through the Reservoir of Sorrow and hit the twelfth jar and the jar *filled*—filled all at once, with a light that was not lamplight, with something warmer and heavier and older than luck—and the boiler, which had been built by a man who had read about boilers, discovered that it had swallowed a gift.
 
