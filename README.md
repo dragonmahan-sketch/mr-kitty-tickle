@@ -8,12 +8,13 @@ Against them: five gentlemen ruined by a single ordinary Tuesday and laughed at 
 
 It is a comic novel about fighting, fortune, and what a city owes the people it has finished with.
 
-## The book
+## Read it
 
-- Five parts, twenty-one chapters, and an epilogue
-- Roughly 56,600 words
-- Full manuscript: `Mr-Kitty-Tickle-and-the-League-of-Most-Unfortunate-Gentlemen.md`
-- Reading copy (6×9 book layout): `Mr Kitty Tickle - a novel.docx`
+- **Chapter by chapter** — the [`chapters`](chapters) folder, one file per chapter, front matter to epilogue
+- **The whole manuscript in one file** — [`manuscript/Mr-Kitty-Tickle-and-the-League-of-Most-Unfortunate-Gentlemen.md`](manuscript/Mr-Kitty-Tickle-and-the-League-of-Most-Unfortunate-Gentlemen.md)
+- **The paperback reading copy** — [`manuscript/Mr Kitty Tickle - a novel.docx`](manuscript/Mr%20Kitty%20Tickle%20-%20a%20novel.docx) (6×9in page size, Georgia 11pt; download it to read or print)
+
+The novel runs to roughly 56,600 words: five parts, twenty-one chapters and an epilogue.
 
 ## Contents
 
