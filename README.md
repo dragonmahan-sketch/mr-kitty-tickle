@@ -1,0 +1,51 @@
+# Mr. Kitty Tickle and the League of Most Unfortunate Gentlemen
+
+*A novel.*
+
+Artie Pell is a hospital clown with nine lives stitched into the collar of his mask, a brass bell that once sat on a ward desk, and an unreasonable talent for finding the one ticklish place in anybody. Sawyer Dragon is his best friend: four tons of bronze-green dragon with twelve medals, a laminated list of Things Heroes Do, and a fire that warms instead of burns.
+
+Against them: five gentlemen ruined by a single ordinary Tuesday and laughed at ever since — a knight rusted into his own armour, a doctor whose cakes nobody can taste, a sea captain nobody can remember, a man nobody can see, and an earl with a pressed four-leaf clover in his pocket and thirty-one years of unanswered letters. Under a ruined opera house, they are building a boiler to steal the luck of the city of Pallsbury.
+
+It is a comic novel about fighting, fortune, and what a city owes the people it has finished with.
+
+## The book
+
+- Five parts, twenty-one chapters, and an epilogue
+- Roughly 56,600 words
+- Full manuscript: `Mr-Kitty-Tickle-and-the-League-of-Most-Unfortunate-Gentlemen.md`
+- Reading copy (6×9 book layout): `Mr Kitty Tickle - a novel.docx`
+
+## Contents
+
+**Part One — The City That Apologized**
+1. The Bank, the Baron, and the Tickle
+2. Nine Lives, More or Less
+3. The League of Most Unfortunate Gentlemen
+4. The Esteemed Hero's Esteemed Problem
+
+**Part Two — Small Tragedies**
+5. The Man Nobody Remembers
+6. The Rust Knight of Pallsbury Bridge
+7. Tea with Doctor Sorrow-Smythe
+8. The Fog Captain
+
+**Part Three — The Unfortunate Truth**
+9. The Ninth Life
+10. What Lord Wince Wanted
+11. The Bright Penny
+12. The Hero's Medal
+
+**Part Four — The Reservoir of Sorrow**
+13. The City Without Luck
+14. The Girl in Ward Three
+15. The Unmasking
+16. Down Where the Sadness Gathers
+17. The Last Tickle
+
+**Part Five — Fortunate Gentlemen**
+18. The Morning After
+19. The Hearing
+20. The League of Most Fortunate Gentlemen
+21. The Last Chapter, Which Is Mostly Tea
+
+**Epilogue** — The Cat on the Wall
