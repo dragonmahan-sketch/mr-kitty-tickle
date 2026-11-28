@@ -14,14 +14,40 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - name: Download the manuscript bundle
-        run: curl -fsSL -o /tmp/manuscript.zip "https://tmpfiles.org/dl/wrAM3O5LTk9s/manuscript-import.zip"
-      - name: Unpack into the repository
-        run: unzip -o /tmp/manuscript.zip -d .
-      - name: Commit the manuscript
         run: |
+          curl -fsSL -o /tmp/manuscript.zip "https://x0.at/84qe.zip"
+          ls -l /tmp/manuscript.zip
+          sha256sum /tmp/manuscript.zip
+
+      - name: Unpack the bundle
+        run: unzip -o /tmp/manuscript.zip -d .
+
+      - name: Commit each chapter on its own
+        run: |
+          set -e
           git config user.name "dragonmahan-sketch"
           git config user.email "dragonmahan@gmail.com"
-          git add -A
-          git commit -m "Add the manuscript: twenty-one chapters, epilogue, and the book files"
+          mkdir -p chapters
+          for f in manuscript/chapters/*.md; do
+            base=$(basename "$f")
+            cp "$f" "chapters/$base"
+            git add "chapters/$base"
+            title=$(grep -m1 '^### ' "$f" | sed 's/^### //')
+            if [ -z "$title" ]; then title="front matter"; fi
+            git commit -m "Add ${base%.md} — ${title}"
+            git push
+          done
+
+      - name: Commit the complete manuscript and the reading copy
+        run: |
+          set -e
+          git add manuscript
+          git commit -m "Add the complete manuscript and the paperback reading copy"
           git push
+
+      - name: Report
+        run: |
+          echo "chapters committed: $(ls chapters | wc -l)"
+          sha256sum manuscript/Mr-Kitty-Tickle-and-the-League-of-Most-Unfortunate-Gentlemen.md
