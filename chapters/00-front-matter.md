@@ -4,16 +4,16 @@
 
 ### A Novel
 
-*Transcribed from the Pallsbury Public Ledger, the minutes of the Pallsbury Benevolent Society, and several unreliable witnesses, with annotations by persons who were not present.*
+**Dragon Mahan**
 
----
+<!-- pagebreak -->
 
 > "Misfortune is not a moral failing. It is weather.
 > And like weather, it is nobody's fault, and everybody's problem."
 >
 > — Epigraph carved above the door of the Pallsbury Home for the Chronically Unlucky, since demolished
 
----
+<!-- pagebreak -->
 
 ### CONTENTS
 
@@ -55,4 +55,20 @@
 
 **Epilogue** — The Cat on the Wall
 
----
+<!-- pagebreak -->
+
+### A NOTE FROM THE AUTHOR
+
+This book claims to have been assembled from the Pallsbury Public Ledger, the minutes of the Pallsbury Benevolent Society, and several unreliable witnesses. Two of those sources do not exist. The third exists and has asked not to be named.
+
+Pallsbury does not exist either, which is the only reason nobody has sued.
+
+The truth underneath is smaller than all that. Hospitals have long evenings, and the people who spend them in costumes are doing a job that does not photograph well and is not often written down.
+
+The dragon, the boiler, the nine lives and the League of Most Unfortunate Gentlemen are invention. The arithmetic of luck — who has it, who is asked to make do without it, and who is expected to be grateful either way — is not.
+
+A story about luck should have some good fights in it. I make no apology for those.
+
+If you have ever been the person nobody remembers: this one is for you. Keep hold of your penny.
+
+Dragon Mahan
