@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1200" width="1400" height="1200" font-family="'EB Garamond', Georgia, 'Times New Roman', serif">
+  <rect width="1400" height="1200" fill="#f4efe2"/>
+
+  <!-- ============ LAND TINTS ============ -->
+  <g stroke="#c9bda2" stroke-dasharray="4 6" stroke-width="1.2">
+    <rect x="40" y="456" width="320" height="484" fill="#ece5d1"/>
+    <rect x="360" y="456" width="400" height="484" fill="#f0e9d6"/>
+    <rect x="760" y="456" width="300" height="484" fill="#ece5d1"/>
+    <rect x="1060" y="456" width="300" height="484" fill="#e7dfc9"/>
+    <rect x="40" y="940" width="1320" height="46" fill="#e2d9c1"/>
+  </g>
+  <g stroke="#c9bda2" stroke-dasharray="4 6" stroke-width="1.2">
+    <rect x="460" y="90" width="600" height="228" fill="#e9e2cd"/>
+    <rect x="1060" y="60" width="300" height="258" fill="#e2d9c1"/>
+  </g>
+
+  <!-- ============ RIVER AND HARBOUR ============ -->
+  <polygon fill="#b9d4d8" stroke="#83a8ad" stroke-width="2"
+    points="0,318 260,312 520,322 690,318 754,318 900,318 1060,330 1140,336 1200,330 1290,306 1400,292
+            1400,600 1290,588 1200,556 1140,520 1060,470 900,458 754,452 690,452 520,458 260,450 0,456"/>
+  <g fill="#6f98a0" font-size="21" letter-spacing="6" opacity="0.85">
+    <text x="150" y="400">THE RIVER PALL</text>
+    <text x="1188" y="404" font-size="18" letter-spacing="4">HARBOUR</text>
+  </g>
+  <text x="1332" y="452" font-size="13" font-style="italic" fill="#6f98a0"
+        transform="rotate(90 1332 452)">to the sea</text>
+  <line x1="1362" y1="286" x2="1362" y2="606" stroke="#83a8ad" stroke-width="2" stroke-dasharray="7 7"/>
+
+  <!-- ============ STREETS ============ -->
+  <g stroke-linecap="round" fill="none">
+    <!-- road casings -->
+    <g stroke="#c6b795" stroke-width="20">
+      <line x1="660" y1="452" x2="660" y2="945"/>
+                  <path d="M470,560 L505,935"/>
+      <path d="M350,507 L470,560"/>
+      <path d="M470,795 L660,788"/>
+      <path d="M60,512 L350,505"/>
+      <path d="M470,268 L1050,248"/>
+      <path d="M722,268 L1230,175"/>
+      <path d="M722,452 L660,470"/>
+    </g>
+    <g stroke="#f0e8d4" stroke-width="13">
+      <line x1="660" y1="452" x2="660" y2="945"/>
+                  <path d="M470,560 L505,935"/>
+      <path d="M350,507 L470,560"/>
+      <path d="M470,795 L660,788"/>
+      <path d="M60,512 L350,505"/>
+      <path d="M470,268 L1050,248"/>
+      <path d="M722,268 L1230,175"/>
+      <path d="M722,452 L660,470"/>
+    </g>
+  </g>
+
+  <!-- ============ TRAM 14 ============ -->
+  <polyline points="120,520 300,515 620,505 690,470 722,452 722,318 760,265 900,255 1060,248 1100,238"
+            fill="none" stroke="#a34b3f" stroke-width="3" stroke-dasharray="9 6" opacity="0.85"/>
+  <g fill="#a34b3f" font-size="15" font-weight="bold">
+    <text x="975" y="240">14</text>
+    <text x="566" y="486">14</text>
+  </g>
+
+  <!-- ============ BRIDGE ============ -->
+  <rect x="688" y="298" width="68" height="172" rx="3" fill="#ded4bd" stroke="#8b7f6a" stroke-width="2.5"/>
+  <g fill="none" stroke="#8b7f6a" stroke-width="2.5">
+    <path d="M700,470 a12,14 0 0 1 24,0"/>
+    <path d="M732,470 a12,14 0 0 1 24,0" transform="translate(-5,0)"/>
+    <path d="M752,470 a9,12 0 0 1 15,0"/>
+  </g>
+  <line x1="688" y1="352" x2="756" y2="352" stroke="#8b7f6a" stroke-width="2"/>
+  <line x1="688" y1="418" x2="756" y2="418" stroke="#8b7f6a" stroke-width="2"/>
+
+  <!-- ============ QUARTER NAMES ============ -->
+  <g fill="#a2977f" font-size="19" letter-spacing="4">
+    <text x="96" y="930">THE CLOSE</text>
+    <text x="470" y="930">CANDLEWICK</text>
+    <text x="800" y="930">GUILD QUARTER</text>
+    <text x="1112" y="930">LOW WARD</text>
+    <text x="628" y="970" font-size="15" letter-spacing="3">THE RISES</text>
+    <text x="700" y="136">THE QUAYS</text>
+    <text x="1124" y="86">KILN FIELDS</text>
+  </g>
+
+  <!-- ============ MARKERS ============ -->
+  <g font-size="15" font-weight="bold" text-anchor="middle">
+    <g fill="#8c2f24">
+      <circle cx="722" cy="385" r="17"/>
+      <circle cx="205" cy="665" r="17"/>
+      <circle cx="215" cy="510" r="17"/>
+      <circle cx="700" cy="522" r="17"/>
+      <circle cx="700" cy="700" r="17"/>
+      <circle cx="700" cy="780" r="17"/>
+      <circle cx="487" cy="700" r="17"/>
+      <circle cx="565" cy="793" r="17"/>
+      <circle cx="935" cy="650" r="17"/>
+      <circle cx="1200" cy="690" r="17"/>
+      <circle cx="1150" cy="540" r="17"/>
+      <circle cx="1120" cy="300" r="17"/>
+      <circle cx="1230" cy="170" r="17"/>
+      <circle cx="600" cy="190" r="17"/>
+    </g>
+    <g fill="none" stroke="#8c2f24" stroke-width="2.5" stroke-dasharray="5 4">
+      <circle cx="940" cy="868" r="17"/>
+      <rect x="863" y="793" width="34" height="34" rx="4"/>
+    </g>
+    <g fill="#f4efe2">
+      <text x="722" y="391">1</text>
+      <text x="205" y="671">2</text>
+      <text x="215" y="516">3</text>
+      <text x="700" y="528">4</text>
+      <text x="700" y="706">5</text>
+      <text x="700" y="786">6</text>
+      <text x="487" y="706">7</text>
+      <text x="565" y="799">8</text>
+      <text x="935" y="656">9</text>
+      <text x="1200" y="696">10</text>
+      <text x="1150" y="546">11</text>
+      <text x="1120" y="306">13</text>
+      <text x="1230" y="176">14</text>
+      <text x="600" y="196">16</text>
+    </g>
+    <g fill="#8c2f24">
+      <text x="940" y="874">12</text>
+      <text x="880" y="816">15</text>
+    </g>
+  </g>
+
+  <!-- ============ MARKER LABELS ============ -->
+  <g fill="#3b362e" font-size="14">
+    <text x="672" y="366" text-anchor="end">Pallsbury Bridge</text>
+    <text x="205" y="702" text-anchor="middle">St. Werburgh's</text>
+    <text x="215" y="490" text-anchor="middle">Water Lane</text>
+    <text x="726" y="527">the bank</text>
+    <text x="726" y="705">Wince House</text>
+    <text x="726" y="785">the bookshop</text>
+    <text x="460" y="705" text-anchor="end">Fennel Row</text>
+    <text x="565" y="826" text-anchor="middle">Midden Lane</text>
+    <text x="935" y="692" text-anchor="middle">the Guild</text>
+    <text x="1200" y="732" text-anchor="middle">St. Alder's</text>
+    <text x="1150" y="584" text-anchor="middle">the opera house</text>
+    <text x="940" y="908" text-anchor="middle">the Reservoir (below)</text>
+    <text x="880" y="856" text-anchor="middle">the Home, site of</text>
+    <text x="1146" y="296">east quay</text>
+    <text x="1230" y="142" text-anchor="middle">the pie factory</text>
+    <text x="600" y="162" text-anchor="middle">Collateral's yard</text>
+  </g>
+
+  <!-- ============ TITLE, COMPASS, SCALE ============ -->
+  <text x="58" y="84" font-size="46" letter-spacing="9" fill="#2f2b26">PALLSBURY</text>
+  <text x="62" y="114" font-size="17" font-style="italic" fill="#7d7362">the city of the Pall · 2026</text>
+
+  <g transform="translate(302,156)">
+    <circle r="30" fill="none" stroke="#a2977f" stroke-width="1.5"/>
+    <path d="M0,-22 L7,8 L0,2 L-7,8 Z" fill="#8c2f24"/>
+    <text y="-34" text-anchor="middle" font-size="14" fill="#7d7362">N</text>
+  </g>
+
+  <g stroke="#8b7f6a" stroke-width="2">
+    <line x1="60" y1="1004" x2="410" y2="1004"/>
+    <line x1="60" y1="996" x2="60" y2="1012"/>
+    <line x1="235" y1="998" x2="235" y2="1010"/>
+    <line x1="410" y1="996" x2="410" y2="1012"/>
+  </g>
+  <text x="60" y="1032" font-size="13" fill="#7d7362">half a mile</text>
+
+  <!-- ============ KEY ============ -->
+  <rect x="0" y="1050" width="1400" height="150" fill="#ece4d0"/>
+  <line x1="0" y1="1050" x2="1400" y2="1050" stroke="#c9bda2" stroke-width="2"/>
+  <g font-size="13.5" fill="#3b362e">
+    <!-- column 1 -->
+    <g>
+      <circle cx="72" cy="1084" r="12" fill="#8c2f24"/><text x="72" y="1089" fill="#f4efe2" text-anchor="middle" font-size="12" font-weight="bold">1</text>
+      <text x="92" y="1089">Pallsbury Bridge</text>
+      <circle cx="72" cy="1118" r="12" fill="#8c2f24"/><text x="72" y="1123" fill="#f4efe2" text-anchor="middle" font-size="12" font-weight="bold">2</text>
+      <text x="92" y="1123">St. Werburgh's &amp; crypt</text>
+      <circle cx="72" cy="1152" r="12" fill="#8c2f24"/><text x="72" y="1157" fill="#f4efe2" text-anchor="middle" font-size="12" font-weight="bold">3</text>
+      <text x="92" y="1157">Water Lane</text>
+      <circle cx="72" cy="1186" r="12" fill="#8c2f24"/><text x="72" y="1191" fill="#f4efe2" text-anchor="middle" font-size="12" font-weight="bold">4</text>
+      <text x="92" y="1191">the bank (Marble Hall)</text>
+    </g>
+    <!-- column 2 -->
+    <g>
+      <circle cx="404" cy="1084" r="12" fill="#8c2f24"/><text x="404" y="1089" fill="#f4efe2" text-anchor="middle" font-size="12" font-weight="bold">5</text>
+      <text x="424" y="1089">Wince House, No. 9</text>
+      <circle cx="404" cy="1118" r="12" fill="#8c2f24"/><text x="404" y="1123" fill="#f4efe2" text-anchor="middle" font-size="12" font-weight="bold">6</text>
+      <text x="424" y="1123">Ellen Grey's bookshop</text>
+      <circle cx="404" cy="1152" r="12" fill="#8c2f24"/><text x="404" y="1157" fill="#f4efe2" text-anchor="middle" font-size="12" font-weight="bold">7</text>
+      <text x="424" y="1157">Fennel Row, the laundromat</text>
+      <circle cx="404" cy="1186" r="12" fill="#8c2f24"/><text x="404" y="1191" fill="#f4efe2" text-anchor="middle" font-size="12" font-weight="bold">8</text>
+      <text x="424" y="1191">Midden Lane</text>
+    </g>
+    <!-- column 3 -->
+    <g>
+      <circle cx="744" cy="1084" r="12" fill="#8c2f24"/><text x="744" y="1089" fill="#f4efe2" text-anchor="middle" font-size="12" font-weight="bold">9</text>
+      <text x="764" y="1089">the Guild</text>
+      <circle cx="744" cy="1118" r="12" fill="#8c2f24"/><text x="744" y="1123" fill="#f4efe2" text-anchor="middle" font-size="12" font-weight="bold">10</text>
+      <text x="764" y="1123">St. Alder's Hospital</text>
+      <circle cx="744" cy="1152" r="12" fill="#8c2f24"/><text x="744" y="1157" fill="#f4efe2" text-anchor="middle" font-size="12" font-weight="bold">11</text>
+      <text x="764" y="1157">the Grand Opera House</text>
+      <circle cx="744" cy="1186" r="12" fill="none" stroke="#8c2f24" stroke-width="2" stroke-dasharray="4 3"/>
+      <text x="744" y="1191" fill="#8c2f24" text-anchor="middle" font-size="12" font-weight="bold">12</text>
+      <text x="764" y="1191">the Reservoir of Sorrow</text>
+    </g>
+    <!-- column 4 -->
+    <g>
+      <circle cx="1076" cy="1084" r="12" fill="#8c2f24"/><text x="1076" y="1089" fill="#f4efe2" text-anchor="middle" font-size="12" font-weight="bold">13</text>
+      <text x="1096" y="1089">east quay and harbour</text>
+      <circle cx="1076" cy="1118" r="12" fill="#8c2f24"/><text x="1076" y="1123" fill="#f4efe2" text-anchor="middle" font-size="12" font-weight="bold">14</text>
+      <text x="1096" y="1123">the pie factory</text>
+      <rect x="1065" y="1141" width="22" height="22" rx="3" fill="none" stroke="#8c2f24" stroke-width="2" stroke-dasharray="4 3"/>
+      <text x="1076" y="1157" fill="#8c2f24" text-anchor="middle" font-size="12" font-weight="bold">15</text>
+      <text x="1096" y="1157">the Home, site of</text>
+      <circle cx="1076" cy="1186" r="12" fill="#8c2f24"/><text x="1076" y="1191" fill="#f4efe2" text-anchor="middle" font-size="12" font-weight="bold">16</text>
+      <text x="1096" y="1191">the Collateral's yard</text>
+    </g>
+  </g>
+  <text x="1340" y="1188" font-size="12" font-style="italic" fill="#a2977f" text-anchor="end">schematic</text>
+</svg>
