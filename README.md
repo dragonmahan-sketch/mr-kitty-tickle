@@ -24,6 +24,21 @@ It is a comic novel about fighting, fortune, and what a city owes the people it 
 
 The novel runs to roughly 56,600 words: five parts, twenty-one chapters and an epilogue.
 
+## Pictures
+
+Eighteen painted illustrations of the cast and the city — **[see the whole gallery](gallery)**.
+
+<p align="center">
+  <a href="gallery/characters/01-artie-pell-mr-kitty-tickle.jpg"><img src="gallery/characters/01-artie-pell-mr-kitty-tickle.jpg" alt="Artie Pell, Mr. Kitty Tickle" width="170"></a>
+  <a href="gallery/characters/02-sawyer-dragon.jpg"><img src="gallery/characters/02-sawyer-dragon.jpg" alt="Sawyer Dragon" width="170"></a>
+  <a href="gallery/characters/04-sir-reginald-grommet-the-rust-knight.jpg"><img src="gallery/characters/04-sir-reginald-grommet-the-rust-knight.jpg" alt="The Rust Knight" width="170"></a>
+</p>
+<p align="center">
+  <a href="gallery/locations/14-the-boiler.jpg"><img src="gallery/locations/14-the-boiler.jpg" alt="The boiler" width="170"></a>
+  <a href="gallery/locations/17-the-reservoir-of-sorrow.jpg"><img src="gallery/locations/17-the-reservoir-of-sorrow.jpg" alt="The Reservoir of Sorrow" width="170"></a>
+  <a href="gallery/locations/15-candlewick-street.jpg"><img src="gallery/locations/15-candlewick-street.jpg" alt="Candlewick Street" width="170"></a>
+</p>
+
 ## Contents
 
 **Part One — The City That Apologized**
