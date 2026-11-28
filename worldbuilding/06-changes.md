@@ -4,36 +4,52 @@ Nothing is edited in the manuscript without an entry here: what the page says, w
 
 ---
 
-## C-001 · The boiler failed twice, and the dates around it disagree
+## C-001 · The boiler's dates — **resolved, applied**
 
-### What the book says
+### What the book said
 
-- The St. Alder's boiler failed **in the winter of 1994**. The emergency fund was raised "to pay for the replacement of the boiler at St. Alder's Children's Hospital, which failed in the winter of 1994" — and the inquiry is "1994. The outbreak at St. Alder's." [ch10, ch11, ch14, ch17; ch7]
+- The St. Alder's boiler failed **in the winter of 1994**; the inquiry was "1994". [ch10, ch11, ch7]
 - The replacement was "bought cheap and in a hurry **in 1996**", and was **eighteen years old** when it failed **in March 2014**. [ch14]
 - "It *was* replaced. In 1996. **Two years after she died.**" [ch14]
-- Lord Wince has been having his day **since 1995**, and has written for **thirty-one years** to a nine-year-old girl. [ch3, ch10, ch16]
+- Lord Wince's grievance ran **thirty-one years**; the hearing was "**thirty-one years to the day** since a boiler had failed", on the 14th of January. [ch19, ch3, ch10, ch16]
+- Amelia Wince, nine, was in bed six **in 1995**. [ch14]
 
 ### The collision
 
-"Two years after she died" puts her death in **1994**. "Thirty-one years" before 2026 puts it in **1995**. Both cannot be the year she died.
+Three anchors disagreed by a year. The one that settles it is the hearing: **14 January 2026 minus thirty-one years is 14 January 1995**, and the book calls that "to the day". Amelia was in bed six in 1995. So the failure is 1995, and "two years after she died" was the outlier.
 
-### Options
+*A note on the options offered: option B was written as "three years after she died", which was bad arithmetic on my part — 1996 minus 1995 is one year. The decision (keep 1995) was right; the number in the option was not. The edits below use "a year".*
 
-**A. She died in the winter of 1994**, in the outbreak, and "thirty-one years" becomes "thirty-two years" wherever it appears. Causally cleanest; four small edits.
+### What was changed (option B, applied)
 
-**B. She died in 1995**, and the replacement is "three years after she died". One edit, and the motif survives untouched.
+| Place | Before | After |
+| --- | --- | --- |
+| ch10, Wince's letter | "failed in the winter of 1994" | "failed on the 14th of January 1995" |
+| ch10, Wince's letter | "In the winter of 1994 my daughter Amelia" | "In January 1995 my daughter Amelia" |
+| ch7, Artie | "1994. The outbreak at St. Alder's." | "1995. The outbreak at St. Alder's." |
+| ch10, Wince | "I haven't laughed since 1994." | "since 1995." |
+| ch10, Artie | "In 1996. Two years after she died." | "In 1996. A year after she died." |
+| ch17, the hoard | "thirty-two years of it … since 1994" | "thirty-one years of it … since 1995" |
+| ch17, Sorrow-Smythe | "thirty-two years draining the joy" | "thirty-one years draining the joy" |
 
-**C. Keep both, and make the gap deliberate**: the boiler failed in 1994, the girl died in 1995 of something the city never connected to it, and Wince's grievance is about the second death rather than the first. No edits; needs one clarifying sentence in ch10.
+**Deliberately left at 1994:** the fund's reallocation. The council vote was **8 November 1994** — before the boiler failed, which is the whole point of the story: the money was already a car park when the ward went cold. Six references, all consistent.
 
-### Recommendation
+### The resulting timeline
 
-**B.** "Thirty-one years" is repeated a dozen times and carries the whole shape of Wince's grievance — it is the reason the League exists. A single change to "three years after she died" fixes the arithmetic without touching the motif.
+1988 fund established · **8 November 1994** fund reallocated, unanimously, four in the afternoon · **14 January 1995** boiler fails, nineteen hours without heat · **17 January** Amelia contracts pneumonia · **23 January 1995** Amelia dies, aged nine · **1995** Wince's last laugh, and the Tuesday he has been having ever since · **1996** the cheap replacement is bought a year after her death · **March 2014** that boiler, eighteen years old, fails · **14 March 2014** Nell Pell dies · **14 January 2026** the hearing, thirty-one years to the day.
 
-**Status:** awaiting a decision. No manuscript edit has been made.
+---
+
+## Correction to the canon pass itself
+
+Two errors of mine, now fixed in `01-canon.md`:
+
+1. **Nell's death date.** I wrote "14 March 2014", then "corrected" it to "2014" on the grounds that the book gave no day. Wrong: chapter fourteen says "She died on the 14th of March, at ten past four in the afternoon". The date stands.
+2. **The boiler's year**, as above.
 
 ---
 
 ## Settled without touching the book
 
-- **Nell's death date.** The book fixes the season (the winter of 2013 and the spring of 2014, bed six by the window) but never the day. Canon will say **2014**, and nothing more precise, until a chapter says otherwise.
-- **Two boilers, not one.** The 1994 boiler, and its cheap 1996 replacement which failed in March 2014. Every later reference should say which one it means.
+- **Two boilers, not one.** The 1995 boiler, and its cheap 1996 replacement that failed in March 2014. Every later reference should say which one it means.
+- **The girl in bed six is Amelia Wince**, not Nell. Nell is the girl Artie lost in 2014; Amelia is the girl Wince wrote to for thirty-one years. They are nineteen years and one boiler apart, and both of them slept by the same window.
