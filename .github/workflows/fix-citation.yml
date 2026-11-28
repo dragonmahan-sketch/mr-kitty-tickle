@@ -1,0 +1,29 @@
+name: fix-citation
+
+on:
+  push:
+    paths:
+      - '.github/workflows/fix-citation.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Correct the Hero Rating Board citation
+        run: |
+          set -e
+          grep -n 'suspended a dragon. \[ch2, ch19\]' worldbuilding/03-luck.md
+          sed -i 's/suspended a dragon\. \[ch2, ch19\]/suspended a dragon. [ch4, ch12, ch19]/' worldbuilding/03-luck.md
+          grep -n 'ch4, ch12, ch19' worldbuilding/03-luck.md
+      - name: Commit
+        run: |
+          set -e
+          git config user.name "dragonmahan-sketch"
+          git config user.email "dragonmahan@gmail.com"
+          git add -A
+          git commit -m "Correct a chapter citation in the luck volume"
+          git push
