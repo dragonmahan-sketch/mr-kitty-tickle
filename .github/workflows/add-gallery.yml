@@ -15,11 +15,21 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Fetch the illustrations
+      - name: Fetch the illustrations (1 of 2)
         run: |
-          curl -fsSL -o /tmp/gallery.zip "https://x0.at/sV8B.zip"
-          sha256sum /tmp/gallery.zip
-          unzip -o /tmp/gallery.zip -d .
+          set -e
+          curl -fL --retry 4 --retry-delay 3 --retry-all-errors --max-time 240 \
+            -A "Mozilla/5.0" -o /tmp/pack1.zip "https://x0.at/3dIX.zip"
+          ls -l /tmp/pack1.zip
+          unzip -o /tmp/pack1.zip -d .
+
+      - name: Fetch the illustrations (2 of 2)
+        run: |
+          set -e
+          curl -fL --retry 4 --retry-delay 3 --retry-all-errors --max-time 240 \
+            -A "Mozilla/5.0" -o /tmp/pack2.zip "https://x0.at/tzng.zip"
+          ls -l /tmp/pack2.zip
+          unzip -o /tmp/pack2.zip -d .
 
       - name: Commit
         run: |
