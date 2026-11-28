@@ -8,6 +8,16 @@
 
 <!-- pagebreak -->
 
+Copyright © 2026 Dragon Mahan. All rights reserved.
+
+No part of this book may be reproduced, distributed, or transmitted in any form or by any means — electronic, mechanical, photocopying, recording or otherwise — without the prior written permission of the author, except in the case of brief quotations embodied in critical reviews and certain other noncommercial uses permitted by copyright law.
+
+This is a work of fiction. Names, characters, places, organizations and incidents are either the product of the author's imagination or are used fictitiously. Any resemblance to actual persons, living or dead, events or locales is entirely coincidental.
+
+First edition, 2026.
+
+<!-- pagebreak -->
+
 > "Misfortune is not a moral failing. It is weather.
 > And like weather, it is nobody's fault, and everybody's problem."
 >
