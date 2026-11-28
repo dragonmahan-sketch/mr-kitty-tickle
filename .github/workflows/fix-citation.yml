@@ -16,9 +16,9 @@ jobs:
       - name: Correct the Hero Rating Board citation
         run: |
           set -e
-          grep -n 'suspended a dragon. \[ch2, ch19\]' worldbuilding/03-luck.md
-          sed -i 's/suspended a dragon\. \[ch2, ch19\]/suspended a dragon. [ch4, ch12, ch19]/' worldbuilding/03-luck.md
-          grep -n 'ch4, ch12, ch19' worldbuilding/03-luck.md
+          echo "before: $(grep -c 'ch2, ch19' worldbuilding/03-luck.md)"
+          sed -i 's/\[ch2, ch19\]/[ch4, ch12, ch19]/g' worldbuilding/03-luck.md
+          echo "after:  $(grep -c 'ch4, ch12, ch19' worldbuilding/03-luck.md)"
       - name: Commit
         run: |
           set -e
