@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="cover/front-cover.jpg" alt="Mr. Kitty Tickle and the League of Most Unfortunate Gentlemen — front cover" width="340">
+</p>
+
 # Mr. Kitty Tickle and the League of Most Unfortunate Gentlemen
 
 *A novel.*
@@ -8,11 +12,15 @@ Against them: five gentlemen ruined by a single ordinary Tuesday and laughed at 
 
 It is a comic novel about fighting, fortune, and what a city owes the people it has finished with.
 
+<p align="center">
+  <img src="cover/back-cover.jpg" alt="Back cover" width="340">
+</p>
+
 ## Read it
 
 - **Chapter by chapter** — the [`chapters`](chapters) folder, one file per chapter, front matter to epilogue
 - **The whole manuscript in one file** — [`manuscript/Mr-Kitty-Tickle-and-the-League-of-Most-Unfortunate-Gentlemen.md`](manuscript/Mr-Kitty-Tickle-and-the-League-of-Most-Unfortunate-Gentlemen.md)
-- **The paperback reading copy** — [`manuscript/Mr Kitty Tickle - a novel.docx`](manuscript/Mr%20Kitty%20Tickle%20-%20a%20novel.docx) (6×9in page size, Georgia 11pt; download it to read or print)
+- **The paperback reading copy** — [`manuscript/Mr Kitty Tickle - a novel.docx`](manuscript/Mr%20Kitty%20Tickle%20-%20a%20novel.docx) (6×9in page size, Georgia 11pt, front cover on page one; download it to read or print)
 
 The novel runs to roughly 56,600 words: five parts, twenty-one chapters and an epilogue.
 
