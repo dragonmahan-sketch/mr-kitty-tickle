@@ -136,7 +136,7 @@ Stage five is when a place starts producing people like the League, which is the
 - **The Guild.** Roof, lift housing, chimney stacks, authority. What it does with any of it is **Open**, and it is the largest unanswered question in the setting. [ch1]
 - **The Collateral.** Nets, hooks, billhooks, grey coats. **Settled:** the nets are luck-catching instruments — a net is a name for "a thing with holes that still holds" — and Captain Marrow's company is hired by institutions that want a district's luck moved without a minute book. [ch1, ch8]
 - **The League of Most Unfortunate Gentlemen.** Five men, a basement, cake and apologies, eleven years old and thirty-one years aggrieved. Not a cult; a complaint with a boiler. [ch3, ch10]
-- **The Hero Rating Board.** **Canon:** it exists, it grades heroism, it suspended a dragon. **Settled:** it is the closest thing the setting has to a regulator of luck, because it is the only body that keeps a public record of who did what for whom. [ch2, ch19]
+- **The Hero Rating Board.** **Canon:** it exists, it grades heroism, it suspended a dragon. **Settled:** it is the closest thing the setting has to a regulator of luck, because it is the only body that keeps a public record of who did what for whom. [ch4, ch12, ch19]
 
 ---
 
